@@ -1,0 +1,34 @@
+ISING MODEL OF EUROPEAN BUSINESS-CYCLE SYNCHRONIZATION
+=================================================================
+
+Input file: /content/drive/MyDrive/art_2026/ising/europa_c_c.csv
+Analysis period: 1996-Q2 to 2025-Q4
+Number of quarters: 119
+Number of countries: 12
+
+BLOCKS
+------
+Euro Core: Belgium, France, Germany, Italy, Netherlands, Spain
+Central Europe: Austria, Czechia, Hungary, Poland, Slovakia, Slovenia
+
+BINARIZATION
+------------
+Spin +1: GDP growth greater than or equal to the country-specific historical mean.
+Spin -1: GDP growth below the country-specific historical mean.
+
+MODEL
+-----
+Exact pairwise maximum-entropy Ising model.
+The partition function was evaluated by complete enumeration of 2^6 = 64 states per block.
+
+BOOTSTRAP
+---------
+Replications: 500
+Moving-block length: 4 quarters
+
+OUTPUTS
+-------
+Tables: /content/drive/MyDrive/art_2026/ising/resultados_europa/tablas
+Figures: /content/drive/MyDrive/art_2026/ising/resultados_europa/figuras
+Bootstrap: /content/drive/MyDrive/art_2026/ising/resultados_europa/bootstrap
+Excel workbook: /content/drive/MyDrive/art_2026/ising/resultados_europa/resultados_completos_modelo_ising.xlsx

@@ -1,0 +1,3 @@
+﻿Block,Mean_J,Mean_absolute_J,Positive_interaction_fraction,Negative_interaction_fraction,Frustrated_triad_fraction,Largest_J_eigenvalue,Smallest_J_eigenvalue
+Euro_Core,0.16615047729886648,0.16615047729886648,1.0,0.0,0.0,0.8588537788950279,-0.3532182766055313
+Central_Europe,0.12534342344144753,0.1297528671272475,0.8666666666666667,0.13333333333333333,0.3,0.660317769791411,-0.38406756287250476
